@@ -362,7 +362,7 @@ class _CollectionViewState extends State<CollectionView> {
     var opened = false;
     try {
       opened = await launchUrl(
-        Uri.parse('https://kiishi.space'),
+        Uri.parse('https://kiishi.live'),
         mode: LaunchMode.externalApplication,
       );
     } on PlatformException {
@@ -370,7 +370,7 @@ class _CollectionViewState extends State<CollectionView> {
     }
     if (!opened && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open kiishi.space.')),
+        const SnackBar(content: Text('Could not open kiishi.live.')),
       );
     }
   }

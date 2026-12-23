@@ -14,7 +14,7 @@ const releaseChannel = String.fromEnvironment(
 );
 const releaseIdentityOrigin = String.fromEnvironment(
   'REGUN_IDENTITY_URL',
-  defaultValue: 'https://regunserver.kiishi.space',
+  defaultValue: 'https://regunserver.kiishi.live',
 );
 
 const maintenanceMessage =
@@ -118,7 +118,7 @@ class AppUpdates {
       return uri;
     }
     if (_platform == 'macos' &&
-        (uri.host == 'regun.kiishi.space' ||
+        (uri.host == 'regun.kiishi.live' ||
             (uri.host == 'github.com' &&
                 RegExp(
                   r'^/ThatSaxyDev/regun/releases/(download|tag|latest)(/|$)',

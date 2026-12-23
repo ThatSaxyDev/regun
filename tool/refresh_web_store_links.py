@@ -17,7 +17,7 @@ STORES = {
 def main():
     config_path, output_path = map(Path, sys.argv[1:])
     config = json.loads(config_path.read_text())
-    endpoint = config.get("REGUN_IDENTITY_URL", "https://regunserver.kiishi.space")
+    endpoint = config.get("REGUN_IDENTITY_URL", "https://regunserver.kiishi.live")
     uri = urlsplit(endpoint)
     if (uri.scheme != "https" or not uri.hostname or uri.username is not None
             or uri.query or uri.fragment or uri.path.rstrip("/")):

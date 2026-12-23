@@ -1,9 +1,9 @@
 {
   "REGUN_RELEASE_CHANNEL": "production",
-  "REGUN_SERVER_HOST": "regunserver.kiishi.space",
+  "REGUN_SERVER_HOST": "regunserver.kiishi.live",
   "REGUN_DATABASE": "regun",
   "REGUN_SERVER_TLS": true,
-  "REGUN_IDENTITY_URL": "https://regunserver.kiishi.space",
+  "REGUN_IDENTITY_URL": "https://regunserver.kiishi.live",
   "REGUN_APPLE_SCRAP": true,
   "REGUN_WEB_SCRAP": false,
   "ONESIGNAL_APP_ID": ""

@@ -38,7 +38,7 @@ class PlayerRegistry {
            Uri.tryParse(
              const String.fromEnvironment(
                'REGUN_IDENTITY_URL',
-               defaultValue: 'https://regunserver.kiishi.space',
+               defaultValue: 'https://regunserver.kiishi.live',
              ),
            );
   static final shared = PlayerRegistry();

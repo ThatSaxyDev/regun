@@ -12,7 +12,7 @@ Future<void> main() async {
   final response = await http.get(
     Uri.parse(
       Platform.environment['REGUN_SCHEMA_URL'] ??
-          'https://regunserver.kiishi.space/v1/database/regun/schema?version=9',
+          'https://regunserver.kiishi.live/v1/database/regun/schema?version=9',
     ),
   );
   if (response.statusCode != 200) throw StateError('Schema unavailable');

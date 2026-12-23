@@ -105,7 +105,7 @@ flutter build macos --release --dart-define-from-file=config/release.local.json
 
 `make buildIPA`, `make buildIOS`, `make buildAPK`, `make build` and `make runRelease` use the combined local release file when present, falling back to the older `config/telling.local.json`. See [release configuration](../config/README.md) for all service defines and the phone command. CI must provide the same file/defines. A build without a project key leaves release checks disabled. `TELLING_API_URL` can override the HTTPS API base; default is `https://telling-api.kiishi.space/api/v1`.
 
-`telling_logger` is pinned to **1.5.0**. Its version-only helper is in an internal library, isolated in `AppUpdates`; full SDK initialization would also collect device/session data and start telemetry timers, contrary to this feature's scope. Review that adapter when updating the dependency. `package_info_plus` uses 9.x to satisfy the SDK's dependency range. Wolka's separate release-check/snooze approach was used as reference; its code and configuration were not changed. Package reference: https://pub.dev/packages/telling_logger#remote-config--force-update.
+`telling_logger` is pinned to **1.5.3**. Its version-only helper is in an internal library, isolated in `AppUpdates`; full SDK initialization would also collect device/session data and start telemetry timers, contrary to this feature's scope. Review that adapter when updating the dependency. `package_info_plus` uses 9.x to satisfy the SDK's dependency range. Wolka's separate release-check/snooze approach was used as reference; its code and configuration were not changed. Package reference: https://pub.dev/packages/telling_logger#remote-config--force-update.
 
 ## Test on the phone
 

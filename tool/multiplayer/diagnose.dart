@@ -7,7 +7,7 @@ Future<void> main() async {
   SpacetimeDbClient? client;
   try {
     client = await SpacetimeDbClient.connect(
-      host: 'regunserver.kiishi.space',
+      host: 'regunserver.kiishi.live',
       database: 'regun',
       ssl: true,
       authStorage: InMemoryTokenStore(),

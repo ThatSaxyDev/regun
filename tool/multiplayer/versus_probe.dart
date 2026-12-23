@@ -83,7 +83,7 @@ Future<void> main() async {
     ),
   );
   try {
-    if (OnlineSession.host != 'regunserver.kiishi.space' ||
+    if (OnlineSession.host != 'regunserver.kiishi.live' ||
         OnlineSession.database != 'regun' ||
         !OnlineSession.tls) {
       throw StateError('Unexpected endpoint');

@@ -1,0 +1,6 @@
+{
+  "project": "godkiishi/signal-foundry",
+  "version": "0.1.0",
+  "channel": "private",
+  "files": "dist"
+}

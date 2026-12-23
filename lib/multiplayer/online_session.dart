@@ -38,7 +38,7 @@ class OnlineSession {
   bool _assetsReady = false;
   static const host = String.fromEnvironment(
     'REGUN_SERVER_HOST',
-    defaultValue: 'regunserver.kiishi.space',
+    defaultValue: 'regunserver.kiishi.live',
   );
   static const database = String.fromEnvironment(
     'REGUN_DATABASE',
